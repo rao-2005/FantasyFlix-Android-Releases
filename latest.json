@@ -1,13 +1,17 @@
 {
-  "version": "1.2.6",
-  "versionCode": 126,
-  "notes": "FantasyFlix 1.2.6 \u2014 verifies the Install Now path.",
-  "apkUrl": "https://github.com/rao-2005/FantasyFlix-Android-Releases/releases/download/v1.2.6/FantasyFlix-1.2.6-arm64-v8a.apk",
-  "sizeBytes": 93515641,
+  "version": "1.2.7",
+  "versionCode": 127,
+  "notes": "Caption tag fix, quality control in player, Beta tags on Downloads, new app icon, Link Devices for phone + desktop + Android TV.",
+  "apkUrl": "https://github.com/rao-2005/FantasyFlix-Android-Releases/releases/download/v1.2.7/FantasyFlix-1.2.7-arm64-v8a.apk",
+  "sizeBytes": 93519673,
   "abis": {
     "arm64-v8a": {
-      "url": "https://github.com/rao-2005/FantasyFlix-Android-Releases/releases/download/v1.2.6/FantasyFlix-1.2.6-arm64-v8a.apk",
-      "sizeBytes": 93515641
+      "url": "https://github.com/rao-2005/FantasyFlix-Android-Releases/releases/download/v1.2.7/FantasyFlix-1.2.7-arm64-v8a.apk",
+      "sizeBytes": 93519673
+    },
+    "armeabi-v7a": {
+      "url": "https://github.com/rao-2005/FantasyFlix-Android-Releases/releases/download/v1.2.7/FantasyFlix-1.2.7-armeabi-v7a.apk",
+      "sizeBytes": 83441015
     }
   }
 }
