@@ -1,13 +1,13 @@
 {
-  "version": "1.2.4",
-  "versionCode": 124,
-  "notes": "FantasyFlix 1.2.4 \u2014 baseline build for GitHub update testing",
-  "apkUrl": "https://github.com/rao-2005/FantasyFlix-Android-Releases/releases/download/v1.2.4/FantasyFlix-1.2.4-arm64-v8a.apk",
-  "sizeBytes": 93514605,
+  "version": "1.2.5",
+  "versionCode": 125,
+  "notes": "FantasyFlix 1.2.5 \u2014 Android now updates from GitHub Releases. Adds the Update Channel row and fixes the OS Build field.",
+  "apkUrl": "https://github.com/rao-2005/FantasyFlix-Android-Releases/releases/download/v1.2.5/FantasyFlix-1.2.5-arm64-v8a.apk",
+  "sizeBytes": 93515645,
   "abis": {
     "arm64-v8a": {
-      "url": "https://github.com/rao-2005/FantasyFlix-Android-Releases/releases/download/v1.2.4/FantasyFlix-1.2.4-arm64-v8a.apk",
-      "sizeBytes": 93514605
+      "url": "https://github.com/rao-2005/FantasyFlix-Android-Releases/releases/download/v1.2.5/FantasyFlix-1.2.5-arm64-v8a.apk",
+      "sizeBytes": 93515645
     }
   }
 }
