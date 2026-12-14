@@ -1,17 +1,17 @@
 {
-  "version": "1.3.0",
-  "versionCode": 130,
-  "notes": "1.3.0 \u2014 new package id com.fantasyflix.app (installs as a new app, not an in-place update of the old one). Continue Watching progress bars, \u00b110s glyph fix, faster batch downloads, VidFast retry, background muting, new download icon, Dynamic Island redesign (iOS).",
-  "apkUrl": "https://github.com/rao-2005/FantasyFlix-Android-Releases/releases/download/v1.3.0/FantasyFlix-1.3.0-arm64-v8a.apk",
-  "sizeBytes": 92731413,
+  "version": "1.3.1",
+  "versionCode": 131,
+  "notes": "Downloads keep running in the background (Android foreground service) with a progress notification showing logo, title and percent.",
+  "apkUrl": "https://github.com/rao-2005/FantasyFlix-Android-Releases/releases/download/v1.3.1/FantasyFlix-1.3.1-arm64-v8a.apk",
+  "sizeBytes": 92749753,
   "abis": {
     "arm64-v8a": {
-      "url": "https://github.com/rao-2005/FantasyFlix-Android-Releases/releases/download/v1.3.0/FantasyFlix-1.3.0-arm64-v8a.apk",
-      "sizeBytes": 92731413
+      "url": "https://github.com/rao-2005/FantasyFlix-Android-Releases/releases/download/v1.3.1/FantasyFlix-1.3.1-arm64-v8a.apk",
+      "sizeBytes": 92749753
     },
     "armeabi-v7a": {
-      "url": "https://github.com/rao-2005/FantasyFlix-Android-Releases/releases/download/v1.3.0/FantasyFlix-1.3.0-armeabi-v7a.apk",
-      "sizeBytes": 82652755
+      "url": "https://github.com/rao-2005/FantasyFlix-Android-Releases/releases/download/v1.3.1/FantasyFlix-1.3.1-armeabi-v7a.apk",
+      "sizeBytes": 82671095
     }
   }
 }
