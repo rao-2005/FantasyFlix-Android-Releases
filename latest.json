@@ -1,17 +1,17 @@
 {
-  "version": "1.3.3",
-  "versionCode": 133,
-  "notes": "Batch downloads now finish the whole selection, with an episode picker. Downloads can be paused and resumed where they stopped. New servers, FilmU works again, dead servers removed. Vidora plays in the app's own player. Theme switch and episode list fixes.",
-  "apkUrl": "https://github.com/rao-2005/FantasyFlix-Android-Releases/releases/download/v1.3.3/FantasyFlix-1.3.3-arm64-v8a.apk",
-  "sizeBytes": 92786249,
+  "version": "1.3.4",
+  "versionCode": 134,
+  "notes": "Fixed: sound playing in the background while checking servers. Server search starts as soon as you open a title, so Play starts faster. The next episode's server is found before the episode ends, so it starts at once. A server you pick that doesn't work now switches to a working one by itself. The last server that worked is tried first. Background server checks are fully silent and never pause other audio. Devices are let in as soon as a name is entered.",
+  "apkUrl": "https://github.com/rao-2005/FantasyFlix-Android-Releases/releases/download/v1.3.4/FantasyFlix-1.3.4-arm64-v8a.apk",
+  "sizeBytes": 92803689,
   "abis": {
     "arm64-v8a": {
-      "url": "https://github.com/rao-2005/FantasyFlix-Android-Releases/releases/download/v1.3.3/FantasyFlix-1.3.3-arm64-v8a.apk",
-      "sizeBytes": 92786249
+      "url": "https://github.com/rao-2005/FantasyFlix-Android-Releases/releases/download/v1.3.4/FantasyFlix-1.3.4-arm64-v8a.apk",
+      "sizeBytes": 92803689
     },
     "armeabi-v7a": {
-      "url": "https://github.com/rao-2005/FantasyFlix-Android-Releases/releases/download/v1.3.3/FantasyFlix-1.3.3-armeabi-v7a.apk",
-      "sizeBytes": 82707591
+      "url": "https://github.com/rao-2005/FantasyFlix-Android-Releases/releases/download/v1.3.4/FantasyFlix-1.3.4-armeabi-v7a.apk",
+      "sizeBytes": 82725031
     }
   }
 }
